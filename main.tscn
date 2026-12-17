@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bhbuqkbotdpcx"]
+
+[ext_resource type="Script" uid="uid://b1l7wl0506bn7" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1667846207]
+script = ExtResource("1_ig7tw")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1354936952]
+speed_scale = 1.08
